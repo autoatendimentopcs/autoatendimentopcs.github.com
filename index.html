@@ -3,185 +3,140 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AUTO PECAS RJ 2021 LTDA - Atendimento especializado em serviços financeiros com parceria autorizada Avipam Corretora de Câmbio. Transparência, segurança e conformidade regulatória.">
+    <meta name="description" content="AUTO PECAS RJ 2021 LTDA - Serviços financeiros com transparência total e parceria com Avipam Corretora de Câmbio Ltda, autorizada pelo Banco Central.">
     <meta name="robots" content="index, follow">
-    <meta name="author" content="AUTO PECAS RJ 2021 LTDA">
-    <title>AUTO PECAS RJ | Serviços Financeiros e Autoatendimento</title>
-    
-    <!-- Open Graph -->
-    <meta property="og:title" content="AUTO PECAS RJ 2021 LTDA - Serviços Financeiros Institucionais">
-    <meta property="og:description" content="Parceria com Avipam Corretora de Câmbio Ltda. Autorizada pelo Banco Central do Brasil.">
+    <title>AUTO PECAS RJ | Serviços Financeiros e Autoatendimento Institucional</title>
+
+    <!-- Open Graph / SEO -->
+    <meta property="og:title" content="AUTO PECAS RJ 2021 LTDA - Transparência e Conformidade Financeira">
+    <meta property="og:description" content="Endereço físico completo • CNPJ verificado • Parceria com corretora autorizada pelo Bacen.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://autoatendimentopcs.com/">
-    <meta property="og:image" content="https://autoatendimentopcs.com/img/hero.jpg">
-    
-    <!-- Twitter Cards -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="AUTO PECAS RJ | Serviços Financeiros">
-    
-    <!-- Favicon e Manifest -->
-    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
-    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-    <link rel="manifest" href="/manifest.webmanifest">
-    
-    <!-- CSS -->
+    <meta property="og:url" content="https://autoatendimentopcs.com">
+    <meta property="og:image" content="https://autoatendimentopcs.com/img/hero-corporate.jpg">
+
     <link rel="stylesheet" href="/css/style.css">
-    
-    <!-- Preloads -->
-    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/img/favicon.ico">
+
     <style>
-        /* CSS Inline para performance inicial + modular */
         :root {
-            --primary: #003087;
+            --primary: #002b5c;
             --secondary: #00a651;
-            --accent: #f5a623;
-            --text: #333333;
+            --accent: #f4a261;
+            --dark: #1a1a1a;
             --light: #f8f9fa;
         }
         * { margin:0; padding:0; box-sizing:border-box; }
-        body { font-family: 'Inter', system-ui, sans-serif; line-height: 1.6; color: var(--text); }
-        .hero { background: linear-gradient(rgba(0,48,135,0.85), rgba(0,48,135,0.85)), url('/img/hero.jpg') center/cover no-repeat; color:white; min-height:100vh; display:flex; align-items:center; }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: #333;
+        }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+
+        /* Hero Premium */
+        .hero {
+            background: linear-gradient(135deg, rgba(0,43,92,0.92), rgba(0,43,92,0.85)), url('/img/hero.jpg') center/cover no-repeat;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            color: white;
+            position: relative;
+        }
+        .hero-content h1 {
+            font-size: 3.8rem;
+            line-height: 1.1;
+            margin-bottom: 1.2rem;
+        }
+        .hero-content p {
+            font-size: 1.35rem;
+            max-width: 700px;
+            margin-bottom: 2rem;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+        }
+        .btn-primary {
+            background: var(--secondary);
+            color: white;
+        }
+        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,166,81,0.3); }
+
+        /* Seções */
+        section { padding: 100px 0; }
+        h2 { font-size: 2.6rem; margin-bottom: 1.5rem; color: var(--dark); }
     </style>
 </head>
 <body>
-    <!-- HEADER -->
-    <header class="header">
-        <nav class="navbar">
-            <div class="container">
-                <div class="logo">
-                    <h1>AUTO PECAS RJ</h1>
-                </div>
-                <ul class="nav-menu">
+
+    <!-- NAV -->
+    <nav class="navbar fixed">
+        <div class="container">
+            <div class="nav-content">
+                <h1 class="logo">AUTO<span>PECAS</span>RJ</h1>
+                <ul>
                     <li><a href="/">Início</a></li>
-                    <li><a href="/sobre/">Sobre</a></li>
+                    <li><a href="/sobre/">Sobre Nós</a></li>
                     <li><a href="/servicos/">Serviços</a></li>
                     <li><a href="/transparencia/">Transparência</a></li>
                     <li><a href="/compliance/">Compliance</a></li>
                     <li><a href="/contato/">Contato</a></li>
                 </ul>
-                <div class="cta-header">
-                    <a href="https://wa.me/11986161506" class="btn-whatsapp">WhatsApp</a>
-                </div>
+                <a href="https://wa.me/5511986161506" class="btn btn-primary" target="_blank">WhatsApp (11) 98616-1506</a>
             </div>
-        </nav>
-    </header>
+        </div>
+    </nav>
 
     <!-- HERO -->
     <section class="hero">
-        <div class="container">
-            <h1>Transparência e Excelência em Serviços Financeiros</h1>
-            <p class="subheadline">AUTO PECAS RJ 2021 LTDA em parceria com Avipam Corretora de Câmbio Ltda. Autorizada e regulada.</p>
-            <div class="cta-buttons">
-                <a href="/servicos/" class="btn-primary">Conheça Nossos Serviços</a>
-                <a href="/contato/" class="btn-secondary">Fale Conosco</a>
-            </div>
-            <div class="trust-badges">
-                <span>✓ Autorizado pelo Banco Central</span>
-                <span>✓ Conformidade LGPD</span>
-                <span>✓ Transparência Total</span>
+        <div class="container hero-content">
+            <h1>Soluções Financeiras com Transparência Total</h1>
+            <p>Empresa com endereço físico verificável, CNPJ ativo e parceria regulada com corretora autorizada pelo Banco Central do Brasil.</p>
+            <div>
+                <a href="/servicos/" class="btn btn-primary">Ver Serviços</a>
+                <a href="/transparencia/" class="btn" style="margin-left:15px; background:white; color:#002b5c;">Conheça Nossa Transparência</a>
             </div>
         </div>
     </section>
 
-    <!-- BENEFÍCIOS -->
-    <section class="benefits">
-        <div class="container">
-            <h2>Por que escolher a AUTO PECAS RJ?</h2>
-            <div class="cards-grid">
-                <div class="card">
-                    <h3>Segurança</h3>
-                    <p>Operações protegidas e auditadas.</p>
-                </div>
-                <div class="card">
-                    <h3>Transparência</h3>
-                    <p>Dados corporativos completos e verificáveis.</p>
-                </div>
-                <div class="card">
-                    <h3>Atendimento</h3>
-                    <p>Suporte especializado 24/7 via WhatsApp.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SOBRE A PARCERIA -->
-    <section class="partnership">
+    <!-- PARCERIA -->
+    <section>
         <div class="container">
             <h2>Parceria Institucional</h2>
-            <p><strong>AUTO PECAS RJ 2021 LTDA (CNPJ 42.699.739/0001-83)</strong> atua como ponto de atendimento em Miguel Pereira - RJ, em parceria operacional com <strong>Avipam Corretora de Câmbio Ltda (CNPJ 03.443.143/0001-66)</strong>, corretora autorizada pelo Banco Central do Brasil desde 1999.</p>
-            <p>Todas as operações financeiras são realizadas em conformidade com a legislação vigente.</p>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;">
+                <div>
+                    <h3>AUTO PECAS RJ 2021 LTDA</h3>
+                    <p><strong>CNPJ:</strong> 42.699.739/0001-83</p>
+                    <p>R. Machado Bitencourt, 442 - Centro<br>
+                    Miguel Pereira - RJ, CEP 26900-000</p>
+                </div>
+                <div>
+                    <h3>Parceira Operacional</h3>
+                    <p><strong>Avipam Corretora de Câmbio Ltda</strong><br>
+                    CNPJ 03.443.143/0001-66<br>
+                    Autorizada pelo Banco Central do Brasil desde 1999.</p>
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- INDICADORES -->
-    <section class="stats">
-        <div class="container">
-            <div class="stat-item"><strong>+10 anos</strong><span>de experiência combinada</span></div>
-            <div class="stat-item"><strong>100%</strong><span>transparência regulatória</span></div>
-        </div>
-    </section>
+    <!-- Mais seções virão na próxima iteração (Benefícios, Como Funciona, FAQ, etc.) -->
 
-    <!-- FOOTER -->
-    <footer class="footer">
+    <footer>
         <div class="container">
-            <div class="footer-grid">
-                <div>
-                    <h4>AUTO PECAS RJ 2021 LTDA</h4>
-                    <p>CNPJ: 42.699.739/0001-83</p>
-                    <p>R. Machado Bitencourt, 442 - Centro</p>
-                    <p>Miguel Pereira - RJ, CEP 26900-000</p>
-                    <p>Brasil</p>
-                    <p>Tel/WhatsApp: (11) 98616-1506</p>
-                </div>
-                <div>
-                    <h4>Empresa Parceira</h4>
-                    <p>Avipam Corretora de Câmbio Ltda</p>
-                    <p>CNPJ: 03.443.143/0001-66</p>
-                    <p>Rua da Assembleia, 51 e 51A, 9º Andar</p>
-                    <p>Rio de Janeiro - RJ</p>
-                </div>
-                <div>
-                    <h4>Links Rápidos</h4>
-                    <ul>
-                        <li><a href="/transparencia/">Transparência</a></li>
-                        <li><a href="/compliance/">Compliance</a></li>
-                        <li><a href="/politica-de-privacidade/">Privacidade</a></li>
-                        <li><a href="/termos/">Termos de Uso</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="copyright">
-                <p>© 2026 AUTO PECAS RJ 2021 LTDA. Todos os direitos reservados. | Site desenvolvido com foco em E-E-A-T e conformidade Google Financial Services.</p>
-            </div>
+            <p><strong>AUTO PECAS RJ 2021 LTDA</strong> • CNPJ 42.699.739/0001-83 • Miguel Pereira/RJ</p>
+            <p>© 2026 - Todos os direitos reservados. Site desenvolvido com foco em E-E-A-T e conformidade Google Financial Services Verification.</p>
         </div>
     </footer>
 
-    <!-- Schema.org -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "AUTO PECAS RJ 2021 LTDA",
-        "url": "https://autoatendimentopcs.com",
-        "logo": "https://autoatendimentopcs.com/img/logo.png",
-        "description": "Prestação de serviços de autoatendimento financeiro em parceria com corretora autorizada.",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "R. Machado Bitencourt, 442",
-            "addressLocality": "Miguel Pereira",
-            "addressRegion": "RJ",
-            "postalCode": "26900-000",
-            "addressCountry": "BR"
-        },
-        "contactPoint": {
-            "@type": "ContactPoint",
-            "telephone": "+55-11-98616-1506",
-            "contactType": "customer service"
-        }
-    }
+    <script>
+        // JS básico para menu mobile e smooth scroll (expandir depois)
+        console.log('%cAUTO PECAS RJ - Versão Enterprise carregada', 'color:#00a651; font-weight:bold');
     </script>
-
-    <script src="/js/main.js"></script>
 </body>
 </html>
